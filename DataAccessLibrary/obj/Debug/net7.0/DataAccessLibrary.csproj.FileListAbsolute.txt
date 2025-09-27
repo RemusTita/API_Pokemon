@@ -1,0 +1,12 @@
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\bin\Debug\net7.0\DataAccessLibrary.deps.json
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\bin\Debug\net7.0\DataAccessLibrary.dll
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\bin\Debug\net7.0\DataAccessLibrary.pdb
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\DataAccessLibrary.csproj.AssemblyReference.cache
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\DataAccessLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\DataAccessLibrary.AssemblyInfoInputs.cache
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\DataAccessLibrary.AssemblyInfo.cs
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\DataAccessLibrary.csproj.CoreCompileInputs.cache
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\DataAccessLibrary.dll
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\refint\DataAccessLibrary.dll
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\DataAccessLibrary.pdb
+C:\Users\titar\source\repos\WebAPIPokemon\DataAccessLibrary\obj\Debug\net7.0\ref\DataAccessLibrary.dll

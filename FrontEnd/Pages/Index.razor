@@ -1,0 +1,48 @@
+﻿@page "/"
+@using FrontEnd.Data
+@using FrontEnd.Models
+@inject PokemonClient client
+
+<div class="container">
+    <div class="pokemon-row">
+        @foreach (var pokemon in pokemons)
+        {
+            <div class="card mb-2" style="max-width: 400px; min-width:300px">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="@pokemon.Sprites.FrontDefault" class="img-fluid rounded-start" alt="Pokemon Sprite">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">@pokemon.Name</h5>
+                            <p class="card-text">
+
+                                @foreach (var type in pokemon.Types)
+                                {
+                                    <span class="type-badge" style="background-color:@PokemonColor.GetTypeColor(type.Types.Name)">@type.Types.Name </span>
+                                }
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@code {
+    PokemonModel pokemon = new();
+
+    readonly List<PokemonModel> pokemons = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        for (var i = 1; i < 108; i++)
+        {
+            pokemons.Add(await client.GetPokemon(i.ToString()));
+            StateHasChanged();
+        }
+    }
+
+}
